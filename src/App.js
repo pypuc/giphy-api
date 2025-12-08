@@ -1,5 +1,6 @@
 import GifSearch from "./components/GifSearch";
 import GifList from "./components/GifList";
+import "./components/Style.css";
 import { Component } from "react";
 
 class App extends Component {
@@ -13,8 +14,8 @@ class App extends Component {
 
   render() {
     return (
-      <div>
-        <h1>Знайди гіфку</h1>
+      <div className="container">
+        <h1 className="title">Знайди гіфку</h1>
         <GifSearch onSearch={this.handleSearch} />
         <GifList keyword={this.state.keyword} />
       </div>
