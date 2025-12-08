@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/giphy-api/static/css/main.0f2cb85b.css",
+    "main.js": "/giphy-api/static/js/main.c3bd94ac.js",
+    "static/js/453.a2a2d451.chunk.js": "/giphy-api/static/js/453.a2a2d451.chunk.js",
+    "index.html": "/giphy-api/index.html",
+    "main.0f2cb85b.css.map": "/giphy-api/static/css/main.0f2cb85b.css.map",
+    "main.c3bd94ac.js.map": "/giphy-api/static/js/main.c3bd94ac.js.map",
+    "453.a2a2d451.chunk.js.map": "/giphy-api/static/js/453.a2a2d451.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.0f2cb85b.css",
+    "static/js/main.c3bd94ac.js"
+  ]
+}
